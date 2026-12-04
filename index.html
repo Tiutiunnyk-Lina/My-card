@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє Портфоліо</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --text-color: #0f172a;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+        .nav-links a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+        section {
+            padding: 120px 5% 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hero {
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1rem;
+            color: #1e293b;
+        }
+        .hero p {
+            font-size: 1.125rem;
+            color: #475569;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-inline: auto;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+        }
+        .card {
+            background: white;
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+        .contact-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        .contact-links a {
+            text-decoration: none;
+            color: #1e293b;
+            background: #f1f5f9;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+        .contact-links a:hover {
+            background: #e2e8f0;
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            section {
+                padding: 100px 5% 40px;
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Візитка.</div>
+            <div class="nav-links">
+                <a href="#home">Головна</a>
+                <a href="#about">Про мене</a>
+                <a href="#contact">Контакти</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Привіт, я Ангеліна </h1>
+        <p>Креативний спеціаліст, що створює сучасні та ефективні рішення. Відкритий до нових викликів та цікавих проєктів.</p>
+        <a href="#contact" class="btn">Зв'язатися зі мною</a>
+    </section>
+
+    <section id="about">
+        <div class="card">
+            <h2>Про мене</h2>
+            <p> Це мій перший публічний сайт</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="card">
+            <h2>Контакти</h2>
+            <p>Готовий до співпраці. Ви можете знайти мене в соціальних мережах або написати на пошту:</p>
+            <div class="contact-links">
+                <a href="mailto:tiutiunnyk_a@plt38.ukr.education">Email</a>
+                <a href="https://t.me/ваш_нінейм" target="_blank">Telegram</a>
+                <a href="https://linkedin.com/in/ваш_профіль" target="_blank">LinkedIn</a>
+                <a href="https://github.com/ваш_профіль" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
