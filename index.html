@@ -7,15 +7,14 @@
     <style>
         :root {
             /* Рожево-жовта палітра */
-            --primary-color: #ec4899; /* Яскравий рожевий */
-            --secondary-color: #eab308; /* Насичений жовтий */
-            --bg-color: #fffef2; /* Дуже світлий жовтий фон */
-            --text-color: #334155; /* Темно-сірий для читабельності */
+            --primary-color: #ec4899; 
+            --secondary-color: #eab308; 
+            --bg-color: #fffef2; 
+            --text-color: #334155; 
             --card-bg: #ffffff;
-            --hover-bg: #fdf2f8; /* Світло-рожевий для ховерів */
+            --hover-bg: #fdf2f8; 
         }
         
-        /* Виправлена помилка: замість '-' тепер '*' для скидання стилів */
         * {
             margin: 0;
             padding: 0;
@@ -165,33 +164,57 @@
             font-size: 1.1rem;
             color: #475569;
         }
-        
-        .contact-links {
-            display: flex;
-            gap: 1.5rem;
-            margin-top: 3rem;
-            flex-wrap: wrap;
+
+        /* Стилі для списку ресурсів */
+        .resource-text {
+            font-weight: 600;
+            font-size: 1.15rem;
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+
+        .resource-list {
+            list-style: none;
+            margin: 1.5rem 0 2.5rem;
+            padding-left: 0;
         }
         
-        .contact-links a {
-            text-decoration: none;
-            color: var(--text-color);
-            background: #f8fafc;
-            padding: 1rem 2rem;
-            border-radius: 12px;
-            font-weight: 600;
-            border: 2px solid transparent;
-            transition: all 0.3s ease;
+        .resource-list li {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            color: #475569;
             display: flex;
             align-items: center;
-            gap: 10px;
         }
         
-        .contact-links a:hover {
-            background: var(--hover-bg);
+        .resource-list li::before {
+            content: '🌸'; /* Квіточка в стилі дизайну */
+            margin-right: 12px;
+            font-size: 1.2rem;
+        }
+        
+        .resource-list a {
             color: var(--primary-color);
-            border-color: rgba(236, 72, 153, 0.2);
-            transform: translateY(-3px);
+            text-decoration: none;
+            font-weight: 700;
+            margin-right: 8px;
+            transition: color 0.3s ease;
+        }
+        
+        .resource-list a:hover {
+            color: var(--secondary-color);
+            text-decoration: underline;
+        }
+
+        /* Зелена кнопка GitHub */
+        .github-btn {
+            background: #2ea043; /* Колір зі скріншоту */
+            border-radius: 8px; /* Менше заокруглення для подібності */
+        }
+        
+        .github-btn:hover {
+            background: #2c974b;
+            box-shadow: 0 10px 20px rgba(46, 160, 67, 0.3);
         }
         
         @media (max-width: 768px) {
@@ -205,12 +228,6 @@
             .card {
                 padding: 2rem;
             }
-            .contact-links {
-                flex-direction: column;
-            }
-            .contact-links a {
-                justify-content: center;
-            }
         }
     </style>
 </head>
@@ -222,7 +239,7 @@
             <div class="nav-links">
                 <a href="#home">Головна</a>
                 <a href="#about">Про мене</a>
-                <a href="#contact">Контакти</a>
+                <a href="#resources">Ресурси</a>
             </div>
         </nav>
     </header>
@@ -230,7 +247,7 @@
     <section id="home" class="hero">
         <h1>Привіт, я <span>Ангеліна</span></h1>
         <p>Початківець у світі веброзробки та креативна особистість. Я люблю створювати гарні, сучасні та зручні речі в інтернеті. Завжди відкрита до нових знань та цікавих ідей.</p>
-        <a href="#contact" class="btn">Написати мені</a>
+        <a href="#resources" class="btn">Мої ресурси</a>
     </section>
 
     <section id="about">
@@ -244,20 +261,19 @@
         </div>
     </section>
 
-    <section id="contact">
+    <section id="resources">
         <div class="card">
-            <h2>Зв'язок зі мною</h2>
-            <p class="about-text">Маєте цікаву пропозицію, запитання чи просто хочете поспілкуватися? Буду рада відповісти! Знайдіть мене за посиланнями нижче:</p>
+            <h2>Навчання</h2>
+            <p class="resource-text">Мої улюблені ресурси для навчання:</p>
             
-            <div class="contact-links">
-                <!-- Посилання тепер повністю робочі -->
-                <a href="mailto:tiutiunnyk_a@plt38.ukr.education">
-                    ✉️ tiutiunnyk_a@plt38.ukr.education
-                </a>
-                <a href="https://t.me/angelink07" target="_blank">
-                    ✈️ Telegram (@angelink07)
-                </a>
-            </div>
+            <ul class="resource-list">
+                <li><a href="https://prometheus.org.ua/" target="_blank">Prometheus</a> — українські онлайн-курси</li>
+                <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a> — зручний довідник з HTML та CSS</li>
+                <li><a href="https://zno.osvita.ua/" target="_blank">ЗНО-онлайн</a> — підготовка до НМТ з усіх предметів</li>
+            </ul>
+
+            <!-- Замініть посилання на свій профіль GitHub -->
+            <a href="https://github.com/Tiutiunnyk-Lina" target="_blank" class="btn github-btn">Мій профіль на GitHub →</a>
         </div>
     </section>
 
